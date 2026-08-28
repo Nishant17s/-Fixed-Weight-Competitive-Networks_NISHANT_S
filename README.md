@@ -32,6 +32,7 @@ No weights are updated during prediction; this is why the network is fixed-weigh
 - matplotlib
 - Source: `src/competitive_network.py`
 - Dataset: `dataset/machine_sensor_data.csv`
+- Notebook: `notebooks/SOM_Analysis.ipynb`
 
 Run from the project root:
 
@@ -45,6 +46,7 @@ The program evaluates all sample records, prints the training-set accuracy and d
 
 - `results/predictions.csv` - per-record predicted condition and winning distance
 - `results/competitive_map.png` - sensor-space visualization and new prediction
+- `screenshots/output.png` - captured project output visualization
 
 The selected demonstration input is vibration `3.1 mm/s` and temperature `66 C`.
 

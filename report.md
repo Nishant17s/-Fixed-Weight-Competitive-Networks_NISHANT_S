@@ -22,10 +22,10 @@ The network uses fixed prototype vectors. After min-max normalization, Euclidean
 Data is loaded from the CSV file, feature limits are calculated, sensor values are normalized, and three fixed prototype neurons represent Normal, Warning, and Critical conditions. Distances are calculated for each observation and the closest prototype is selected.
 
 ## 6. Implementation
-The implementation uses Python and matplotlib. The source file is `src/competitive_network.py` and the input data is `dataset/machine_sensor_data.csv`. Execute `python src/competitive_network.py` from the repository root.
+The implementation uses Python and matplotlib. The source file is `src/competitive_network.py`, the input data is `dataset/machine_sensor_data.csv`, and the companion analysis notebook is `notebooks/SOM_Analysis.ipynb`. Execute `python src/competitive_network.py` from the repository root.
 
 ## 7. Results & Output
-Running the program produces `results/predictions.csv` and `results/competitive_map.png`. The demonstration input is vibration 3.1 mm/s and temperature 66 C. The terminal output records all prototype distances and the winning neuron.
+Running the program produces `results/predictions.csv` and `results/competitive_map.png`; `screenshots/output.png` preserves the output visualization for demonstration. The demonstration input is vibration 3.1 mm/s and temperature 66 C. The terminal output records all prototype distances and the winning neuron.
 
 ## 8. Analysis
 The distance comparison makes the classification decision transparent. Prototype placement controls the boundaries between operating conditions. Fixed weights make inference simple and fast, but the prototypes must be chosen from domain knowledge or a previous design process. A point close to a boundary should be flagged for additional inspection because its winning distance may not be strongly separated from the second-best distance.
