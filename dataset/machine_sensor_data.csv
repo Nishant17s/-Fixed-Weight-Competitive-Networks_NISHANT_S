@@ -1,0 +1,13 @@
+machine_id,vibration_mm_s,temperature_c,condition
+M01,1.2,42,Normal
+M02,1.5,45,Normal
+M03,1.8,47,Normal
+M04,2.1,55,Warning
+M05,2.4,58,Warning
+M06,2.7,61,Warning
+M07,3.6,72,Critical
+M08,3.9,75,Critical
+M09,4.2,79,Critical
+M10,1.6,44,Normal
+M11,2.5,59,Warning
+M12,4.0,77,Critical

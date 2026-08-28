@@ -1,0 +1,13 @@
+machine_id,actual_condition,predicted_condition,distance_to_winner,vibration_mm_s,temperature_c
+M01,Normal,Normal,0.1803,1.2,42
+M02,Normal,Normal,0.0535,1.5,45
+M03,Normal,Normal,0.0611,1.8,47
+M04,Warning,Warning,0.2492,2.1,55
+M05,Warning,Warning,0.1207,2.4,58
+M06,Warning,Warning,0.0135,2.7,61
+M07,Critical,Critical,0.1340,3.6,72
+M08,Critical,Critical,0.0081,3.9,75
+M09,Critical,Critical,0.1414,4.2,79
+M10,Normal,Normal,0.0489,1.6,44
+M11,Warning,Warning,0.0780,2.5,59
+M12,Critical,Critical,0.0568,4.0,77
